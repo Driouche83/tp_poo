@@ -1,0 +1,12 @@
+{
+    "nom": "abdelhadi",
+    "prenom": " essalhi",
+    "tel": "000000000",
+    "specialite": "math",
+    "salaire": 15000,
+    "anciennete": 2,
+    "etat_familial": "marie",
+    "dateNaissance": "15/05/1975",
+    "adresse": "soq sebt",
+    "email": "abdelhadi@email.com"
+}

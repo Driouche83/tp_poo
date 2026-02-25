@@ -1,0 +1,12 @@
+{
+    "nom": "kamal",
+    "prenom": "moufal",
+    "tel": "111111111",
+    "specialite": "physique",
+    "salaire": 15000,
+    "anciennete": 3,
+    "etat_familial": "marie",
+    "dateNaissance": "20/03/1985",
+    "adresse": "sidi boughaleb",
+    "email": "kamal@email.com"
+}

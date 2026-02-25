@@ -1,0 +1,12 @@
+{
+    "nom": "mouhamed",
+    "prenom": "yazid",
+    "tel": "0555555555",
+    "specialite": "informatique",
+    "salaire": 15000,
+    "anciennete": 1,
+    "etat_familial": "celibataire",
+    "dateNaissance": "01/01/1980",
+    "adresse": "sidi bel abbes",
+    "email": "mouhamed@email.com"
+}
